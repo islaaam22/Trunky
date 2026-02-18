@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style> 
+    .checkout-wrapper{
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+/* LEFT SIDE */
+.checkout-left{
+  flex:1;
+  min-width:320px;
+}
+
+.checkout-left h2{
+  margin-bottom:20px;
+  color: var(--third-color);
+}
+
+.form-box{
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.05);
+  margin-bottom:20px;
+}
+
+.form-box h3{
+  margin-bottom:15px;
+  color:#333;
+}
+
+.input-group{
+  display:flex;
+  gap:10px;
+}
+
+.form-box input{
+  width:100%;
+  padding:12px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  margin-bottom:10px;
+  transition:.3s;
+}
+
+.form-box input:focus{
+  border-color: var(--third-color);
+  outline:none;
+}
+
+.payment{
+  display:block;
+  margin-bottom:8px;
+  font-size:14px;
+}
+
+.card-box .row{
+  display:flex;
+  gap:10px;
+}
+
+/* RIGHT SIDE */
+.checkout-right{
+  width:340px;
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+  height: fit-content;
+}
+
+.checkout-right h3{
+  margin-bottom:20px;
+}
+
+.product{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:12px;
+  color:#555;
+}
+
+.total{
+  display:flex;
+  justify-content:space-between;
+  font-weight:bold;
+  font-size:18px;
+  border-top:1px solid #eee;
+  padding-top:15px;
+  margin-top:15px;
+}
+
+.checkout-btn{
+  width:100%;
+  margin-top:20px;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background: var(--third-color);
+  color:#fff;
+  font-size:16px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.checkout-btn:hover{
+  background:#006d6d;
+  transform: translateY(-2px);
+  box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+
+</style>
+</head>
+<body>
+
+<section class="checkout section-p1">
+
+  <div class="checkout-wrapper">
+
+    <!-- LEFT -->
+    <div class="checkout-left">
+
+      <h2>Checkout</h2>
+
+      <div class="form-box">
+        <h3>Shipping Information</h3>
+
+        <div class="input-group">
+          <input type="text" placeholder="Full Name">
+          <input type="email" placeholder="Email Address">
+        </div>
+
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="Street Address">
+        <input type="text" placeholder="City">
+      </div>
+
+      <div class="form-box">
+        <h3>Payment Method</h3>
+
+        <label class="payment">
+          <input type="radio" name="pay" checked>
+          Cash on Delivery
+        </label>
+
+        <label class="payment">
+          <input type="radio" name="pay">
+          Credit Card
+        </label>
+
+        <div class="card-box">
+          <input type="text" placeholder="Card Number">
+          <div class="row">
+            <input type="text" placeholder="MM/YY">
+            <input type="text" placeholder="CVV">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+  </div>
+
+</section>
+
+
+
+</body>
+</html>

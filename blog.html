@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" content="width=device-width, initial-scale=1.0">
+  <title>Trunky Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="all.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&#038;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="blog.css">
+</head>
+<body class="blog-page">
+  
+<section class="header">
+    <a href="#"><img src="images/Logo.jpeg" style="width: 100px;" class="logo" alt=""></a>
+    <div>
+      <ul class="nav">
+        <li><a class="home" href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html">Log In</a></li>
+        <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
+      </ul>
+    </div>
+  </section>
+
+
+<section class="video-hero" id="videoHero">
+  <video autoplay muted loop>
+    <source src="images/vid.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay">
+    <h1>Welcome to Trunky Blog</h1>
+    <p>Discover Style • Trends • Streetwear</p>
+  </div>
+</section>
+
+
+<section class="blog-section">
+
+  <div class="blog-card">
+    <img src="images/doble.jpeg" alt="">
+    <div class="content">
+      <h2>Argentina T-Shirt Top Trends 2026</h2>
+      <p>
+        Explore the latest fashion trends and how to style your outfits
+        for a bold and confident look.
+      </p>
+      <a href="shop.html"><button>Read More</button></a>
+    </div>
+  </div>
+</section>
+
+<section class="about-section">
+  <h2>About Trunky</h2>
+  <p>
+    Trunky is a modern streetwear brand focused on high quality,
+    comfort, and bold design. Our mission is to redefine casual
+    fashion and bring confidence to every outfit.
+  </p>
+
+  <div class="about-stats">
+    <div>
+      <h3>5000+</h3>
+      <p>Happy Customers</p>
+    </div>
+    <div>
+      <h3>120+</h3>
+      <p>Products</p>
+    </div>
+    <div>
+      <h3>4.9★</h3>
+      <p>Average Rating</p>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section">
+  <div class="blog-card ">
+    <img src="images/f.jpeg" alt="">
+    <div class="content">
+      <h2>How We Design Our Collections</h2>
+      <p>
+        Behind every Trunky product there is creativity, passion, and
+        attention to every small detail.
+      </p>
+      <a href="shop.html"><button>Read More</button></a>
+    </div>
+  </div>
+
+</section>
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <img src="images/Logo.jpeg" class="footer-logo" alt="">
+      <p>
+        Trunky provides high-quality fashion products with modern designs.
+        Discover the latest trends and enjoy premium comfort.
+      </p>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> Cairo, Egypt</p>
+      <p><strong>Phone:</strong> +20 10 19985890</p>
+      <p><strong>Email:</strong> info@trunky.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Trunky. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+<script>
+if (document.body.classList.contains("blog-page")) {
+
+  const navbar = document.querySelector(".header");
+  const videoHero = document.getElementById("videoHero");
+
+  window.addEventListener("scroll", () => {
+    const videoHeight = videoHero.offsetHeight;
+    const scrollPosition = window.scrollY;
+
+    if (scrollPosition > videoHeight - 100) {
+      navbar.classList.add("show");
+    } else {
+      navbar.classList.remove("show");
+    }
+  });
+
+}
+</script>
+
+</body>
+</html>

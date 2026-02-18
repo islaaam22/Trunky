@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop - Trunky</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+  <section class="header">
+    <a href="#"><img src="images/Logo.jpeg" style="width: 100px;" class="logo" alt=""></a>
+    <div>
+      <ul class="nav">
+        <li><a class="home" href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html">Log In</a></li>
+<li>
+  <a href="cart.html" class="cart-link">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span id="cart-count" class="cart-count">0</span>
+  </a>
+</li>
+      </ul>
+    </div>
+  </section>
+
+<!-- Products -->
+<section class="products">
+  <h2>Shop Products</h2>
+  <div class="pro-container">
+
+    <div class="pro">
+      <img src="images/spe4y.jpeg" style="width: 250px;" alt="">
+      <a href="product.html?id=1" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>
+      <div class="des">
+        <span>Trunky</span>
+        <h5>Argentina T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>78$</h4>
+      </div>
+      <button onclick="addToCart('Argentina T-Shirt', 78, 'images/spe4y.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/barca.jpeg" style="width: 250px;" alt="">
+  
+        <a href="product.html?id=2" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>    <div class="des">
+        <span>Trunky</span>
+        <h5>Barca Hoodie</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>95$</h4>
+      </div>
+      <button onclick="addToCart('Barca Hoodie', 195, 'images/barca.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/WhatsApp Image 2026-02-16 at 11.51.30 AM.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=3" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Arcenal White Tee</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>55$</h4>
+      </div>
+      <button onclick="addToCart('Arcenal White Tee', 55, 'images/anas.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/f.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=4" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Miami T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>120$</h4>
+      </div>
+      <button onclick="addToCart('Miami T-Shirt', 120, 'images/f.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/aresenal.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=5" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Arcenal White Tee</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>110$</h4>
+      </div>
+      <button onclick="addToCart('Arcenal White Tee', 55, 'images/aresenal.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/ajax.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=6" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Ajax T-shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>85$</h4>
+      </div>
+      <button onclick="addToCart('Ajax T-shirt', 85, 'images/ajax.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/anas.jpeg" style="width: 250px;" alt="">
+            <a href="product.html?id=7" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a> <div class="des">
+        <span>Trunky</span>
+        <h5>Miami T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>85$</h4>
+      </div>
+      <button onclick="addToCart('Miami T-Shirt', 85, 'images/anas.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/WhatsApp Image 2026-02-13 at 4.59.20 PM (1).jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=8" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+          </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Madreid Hoodie</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>150$</h4>
+      </div>
+      <button onclick="addToCart('Madreid Hoodie', 150, 'images/WhatsApp Image 2026-02-13 at 4.59.20 PM (1).jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/doble.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=9" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Argentina T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>78$</h4>
+      </div>
+      <button onclick="addToCart('Argentina T-Shirt', 78, 'images/doble.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/rm.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=10" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Madrid T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>115$</h4>
+      </div>
+      <button onclick="addToCart('Madrid T-Shirt', 115, 'images/rm.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/rback.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=11" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Madrid T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>130$</h4>
+      </div>
+      <button onclick="addToCart('Madrid T-Shirt', 115, 'images/rback.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/j.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=12" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Barca Hoodie</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>115$</h4>
+      </div>
+      <button onclick="addToCart('Barca Hoodie', 115, 'images/j.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/c.jpeg" style="width: 250px;" alt="">
+        <a href="product.html?id=13" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>    <div class="des">
+        <span>Trunky</span>
+        <h5>Barca T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>88$</h4>
+      </div>
+      <button onclick="addToCart('Barca T-Shirt', 88, 'images/c.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/WhatsApp Image 2026-02-13 at 4.59.20 PM.jpeg" style="width: 250px;" alt="">
+        <a href="product.html?id=14" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>     <div class="des">
+        <span>Trunky</span>
+        <h5>Track Pants</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="far fa-star"></i>
+        </div>
+        <h4>150$</h4>
+      </div>
+      <button onclick="addToCart('Madreid Hoodie', 150, 'images/back.jpg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/jback.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=15" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Barca Hoodie</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <h4>195$</h4>
+      </div>
+      <button onclick="addToCart('Barca Hoodie', 195, 'images/clean-blank-shirt-hanger.jpg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+    <div class="pro">
+      <img src="images/d.jpeg" style="width: 250px;" alt="">
+          <a href="product.html?id=16" class="view-icon">
+      <i class="fa-solid fa-eye"></i>
+    </a>   <div class="des">
+        <span>Trunky</span>
+        <h5>Argentina T-Shirt</h5>
+        <div class="star">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <h4>78$</h4>
+      </div>
+      <button onclick="addToCart('Argentina T-Shirt', 78, 'images/d.jpeg')" class="btn">
+        Add To Cart
+      </button>
+    </div>
+
+  </div>
+  
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <img src="images/Logo.jpeg" class="footer-logo" alt="">
+      <p>
+        Trunky provides high-quality fashion products with modern designs.
+        Discover the latest trends and enjoy premium comfort.
+      </p>
+      <div class="social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p><strong>Address:</strong> Cairo, Egypt</p>
+      <p><strong>Phone:</strong> +20 10 19985890</p>
+      <p><strong>Email:</strong> info@trunky.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Trunky. All Rights Reserved.</p>
+  </div>
+</footer>
+
+
+
+<script>
+function addToCart(name, price, image) {
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  let existingProduct = cart.find(item => item.name === name);
+
+  if (existingProduct) {
+    existingProduct.quantity += 1;
+  } else {
+    cart.push({
+      name: name,
+      price: price,
+      image: image,
+      quantity: 1
+    });
+  }
+
+  localStorage.setItem("cart", JSON.stringify(cart));
+  alert("Product Added To Cart ");
+}
+function addToCart(name, price, image) {
+
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  let existingProduct = cart.find(item => item.name === name);
+
+  if (existingProduct) {
+    existingProduct.quantity += 1;
+  } else {
+    cart.push({
+      name: name,
+      price: price,
+      image: image,
+      quantity: 1
+    });
+  }
+
+localStorage.setItem("cart", JSON.stringify(cart));
+updateCartCount();
+
+  alert("Product Added To Cart");
+}
+function updateCartCount() {
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  // نجمع الكميات مش عدد المنتجات بس
+  let totalQuantity = cart.reduce((total, item) => total + item.quantity, 0);
+
+  document.getElementById("cart-count").innerText = totalQuantity;
+}
+
+// أول ما الصفحة تفتح
+updateCartCount();
+</script>
+
+
+</body>
+</html>

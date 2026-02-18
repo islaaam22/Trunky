@@ -1,0 +1,544 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root{
+  --main-color: #19c8fa;;
+  --trasparent-color: #ba2818;
+  --section-padding: 100px;
+  --third-color: #008b8b;
+  --section-padding: 100px;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  font-family: "open sans" , sans-serif;
+  width: 100%;
+}
+
+.section-p1{
+  padding: 40px 80px;
+}
+.section-m{
+  margin: 40px 0;
+}
+
+
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #E3E6F3;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.10);
+  position: sticky;
+  z-index: 999;
+  top: 0;
+  left: 0;
+}
+.nav a{
+  text-decoration: none;
+  color: #7b6d6d;
+  font-weight: 600;
+  font-size: 16px;
+  transition: .3s ease;
+}
+.nav{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+li {
+  list-style: none;
+  padding: 10px;
+  position: relative;
+}
+ul li a:hover {
+  color: #008b8b;
+}
+.home {
+  color: darkcyan;
+}
+ul li a.home::after,
+ul li a:hover::after{
+  content: "";
+  width: 30%;
+  height: 2px;
+  background: darkcyan;
+  position: absolute;
+  bottom: -4px;
+  left: 20px;
+}
+
+/* header */
+.hero{
+  background-image: url(images/dd.jpeg);
+  width: 100%;
+  height: 90vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top 25% right 0 bottom 80% ;
+  padding: 0 80px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.hero h2 {
+  padding-bottom: 15px;
+  color: var(--trasparent-color);
+}
+.hero h1
+{
+  color: var(--third-color);
+}
+.hero p{
+  color: #7b6d6d;
+  padding-bottom: 50px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(to right, #f5d0c5, #f9e0d8);
+  color: var(--trasparent-color);
+  border-style: none;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: .3s;
+  cursor: pointer;
+}
+.btn:hover{
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.hero .btn a {
+  text-decoration: none;
+  color: var(--trasparent-color);
+
+}
+
+
+/* products */
+.products{
+  text-align: center;
+  margin: 50px 0px;
+}
+.pro-container {
+  margin: 0 20px;
+}
+.products h2{
+  padding: 15px;
+  font-size: 30px;
+  color: var(--third-color);
+}
+.products p {
+  padding-bottom: 20px;
+  color: var(--trasparent-color);
+}
+.products .pro {
+  width: 23%;
+  min-width: 250px;
+  border-radius: 25px;
+  padding: 10px 12px;
+  margin: 15px 0;
+  cursor: pointer;
+  box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.02);
+  transition: .3s ease ;
+  border: 1px solid #cce7d0;
+  position: relative;
+}
+.products .pro:hover{
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.06);
+    transform: scale(1.1)
+}
+.products .pro img{
+  width: 300px;
+  border-radius: 20px;
+}
+.products .pro .des{
+  text-align: start;
+  padding: 10px 0;
+}
+.products .pro .des span{
+  color: #606063;
+  font-size: 12px;
+}
+.products .pro .des h5 {
+  padding-top: 7px;
+  color: var(--third-color);
+  font-size: 14px;
+}
+.products .pro .des i {
+  font-size: 12px;
+  color: rgb(243, 181, 25);
+}
+.products .pro .des h4{
+  padding-top: 7px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--trasparent-color);
+}
+.products a{
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  border-radius: 50px;
+  background-color: #e8f6ea;
+  font-weight: 500;
+  color: var(--third-color);
+  border: 1px solid #cce7d0;
+  position: absolute;
+  bottom: 20px;
+  right: 10px;
+}
+.products .pro-container{
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* banner */
+.banner{
+  background-image: url(https://elzerowebschool.github.io/HTML_And_CSS_Template_Two/images/quote.jpg);
+  background-size: cover;
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 50px 0;
+  z-index: 1;
+}
+.banner::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgb(0 0 0 / 70%);
+  height: 100%;
+  z-index: -1;
+}
+.banner h4{
+  padding: 10px 0;
+}
+.banner h2{
+  padding: 20px 0;
+}
+.banner span {
+  color: red;
+}
+.banner button{
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.banner button:hover{
+  background-color: var(--trasparent-color);
+}
+
+/* categories */
+.cat {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.cat .banner-box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url(images/back.jpg);
+  width: 580px;
+  height: 50vh;
+  padding: 30px;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: .3s ease;
+}
+.cat .banner-box:hover{
+  transform: translateX(10px);
+}
+.cat h4 {
+  font-size: 20px;
+  padding-bottom: 10px;
+}
+.cat h2{
+  padding-bottom: 10px;
+  font-size: 28px;
+  color: var(--trasparent-color);
+}
+.cat span {
+  padding: 12px 0;
+}
+.cat button{
+  border-radius: 5px;
+  border-style: none;
+  padding: 10px;
+  cursor: pointer;
+  outline: none;
+  font-size: 13px;
+  transition: .3s;
+  background-color: rgba(0, 0, 0, 0.382);
+  color: white;
+}
+.cat .banner-box:hover button{
+  background-color: var(--third-color);
+}
+.cat .box2{
+  background-image: url(images/clean-blank-shirt-hanger.jpg);
+}
+.banner3{
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 80px;
+  padding-bottom: 20px;
+  transition: .3s ease;
+}
+.banner3 .banner-box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url(images/back.jpg);
+  width: 300px;
+  cursor: pointer;
+  min-width: 30%;
+  height: 30vh;
+  padding: 30px;
+  background-size: cover;
+  transition: .3s ease;
+  background-position: center;
+}
+.banner3 .banner-box:hover{
+  transform: translateX(7px)
+}
+.banner3 .box3 {
+  background-image: url(images/vv.jpg);
+}
+.banner3 .box4 {
+  background-image: url(images/mm.jpg);
+}
+.banner3 .box5 {
+  background-image: url(images/delivery.jpg);
+}
+.banner3 h2{
+  color: var(--trasparent-color);
+  font-weight: 900;
+  font-size: 22px;
+  padding-bottom: 10px;
+}
+.banner3 h3{
+  font-weight: 800;
+  font-size: 15px;
+}
+
+
+/* Sub */
+.subscribe {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-image: url(https://elzerowebschool.github.io/HTML_And_CSS_Template_Two/images/subscribe.jpg);
+  background-size: cover;
+  padding-left: 100px;
+  position: relative;
+  color: white;
+  margin-top: 70px;
+}
+.subscribe::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0 0 0 / 70%);
+}
+.subscribe .container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 992px) {
+  .subscribe .container {
+    flex-direction: column;
+  }
+}
+.subscribe form {
+  display: flex;
+  position: relative;
+  width: 500px;
+  max-width: 100%;
+}
+.subscribe form i {
+  position: absolute;
+  top: 30px;
+  left: 13px;
+  transform: translate(50%);
+}
+.subscribe form input[type="email"] {
+  border: 1px solid white;
+  border-right: none;
+  background: none;
+  color: white;
+  padding: 20px 20px 20px 60px;
+  caret-color: var(--main-color);
+  width: calc(100% - 130px);
+}
+.subscribe form input[type="submit"] {
+  width: 130px;
+  border: 1px solid white;
+  border-left: none;
+  cursor: pointer;
+  background-color: var(--main-color);
+  color: white;
+  text-transform: uppercase;
+}
+.subscribe form ::placeholder {
+  color: white;
+}
+.subscribe p {
+  margin-left: 50px;
+  color: white;
+}
+@media (max-width: 992px) {
+  .subscribe p {
+    margin-top: 30px;
+  }
+}
+
+
+/* footer */
+/* .footer {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.footer .col{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+.footer img{
+  margin-bottom: 30px;
+}
+.footer h4{
+  font-size: 14px;
+  padding-bottom: 20px;
+}
+.footer p{
+  font-size: 13px;
+  margin: 0 0 8px 0;
+}
+.footer a{
+  font-size: 13px;
+  text-decoration: none;
+  color: #222;
+  margin-bottom: 10px;
+}
+.footer .follow i{
+  color: #465b52;
+  padding-right: 4px;
+  cursor: pointer;
+}
+.footer .follow i:hover,
+.footer a:hover{
+  color: var(--third-color);
+}
+.footer .copyright{
+  width: 100%;
+  text-align: center;
+} */
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background-color: #111;
+  color: #fff;
+  padding: 60px 10%;
+  margin-top: 80px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.footer-logo {
+  width: 100px;
+  margin-bottom: 15px;
+}
+
+.footer-col h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  position: relative;
+}
+
+.footer-col h4::after {
+  content: "";
+  width: 40px;
+  height: 3px;
+  background: #ff4d4d;
+  display: block;
+  margin-top: 8px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #ff4d4d;
+  padding-left: 5px;
+}
+
+.social a {
+  display: inline-block;
+  margin-right: 10px;
+  color: #fff;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social a:hover {
+  color: #ff4d4d;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
